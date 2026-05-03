@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+ENV/
+
+# Spark
+*.log
+*.tmp
+metastore_db/
+derby.log
+spark-warehouse/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+log/
+
+# Temporarily generated files
+task1_output.log
+task1_output_raw.log
+producer_output.log
